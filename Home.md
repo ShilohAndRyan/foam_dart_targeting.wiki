@@ -1,0 +1,2 @@
+Welcome to the foam_dart_targeting wiki!
+TODO: Add documentation
